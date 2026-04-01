@@ -1,0 +1,18 @@
+{
+  "branch": "main",
+  "depends_recipe": "",
+  "description_control": "",
+  "description_recipe": "Vuplus wit.ai speech to text plugin",
+  "history_source_dir": "witaispeechtotext",
+  "internal_package_name": "enigma2-plugin-extensions-witaispeechtotext",
+  "module_dir_name": "witaispeechtotext",
+  "output_subdir": "witaispeechtotext",
+  "package_name": "enigma2-plugin-extensions-witaispeechtotext",
+  "plugin_src_rel": "witaispeechtotext",
+  "python_package": "witaispeechtotext",
+  "rdepends_recipe": "python3-requests",
+  "replaces": "",
+  "repo_name": "witaispeechtotext",
+  "rrecommends": "",
+  "rreplaces": ""
+}
