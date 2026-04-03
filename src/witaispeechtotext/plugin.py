@@ -116,7 +116,7 @@ class WitAiSttThread(threading.Thread):
 				'Content-Type': 'audio/wav'
 			}
 
-			#params = {'verbose':True}
+			# params = {'verbose':True}
 			resp = requests.post(
 					url=full_url,
 					data=fd,
