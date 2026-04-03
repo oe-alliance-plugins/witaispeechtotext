@@ -1,20 +1,18 @@
 from __future__ import print_function
 from Plugins.Plugin import PluginDescriptor
-from Components.config import config, ConfigBoolean
+from Components.config import config
 import os
 
 from Screens.Screen import Screen
 from Screens.MessageBox import MessageBox
-from Components.Label import Label
 from Components.ActionMap import ActionMap
-from Components.config import config, ConfigSubsection, getConfigListEntry, ConfigText
+from Components.config import ConfigSubsection, getConfigListEntry, ConfigText
 from Components.ConfigList import ConfigListScreen
 from Components.Sources.StaticText import StaticText
 
 from enigma import eTimer
 
 import requests
-import json
 import threading
 
 config.plugins.witaisttsetup = ConfigSubsection()
@@ -141,9 +139,9 @@ class WitAiSttThread(threading.Thread):
 			self.updateTime()
 			try:
 				text = self.runRequestPost()
-			except:
+			except Exception:
 				print("[WitAiSttThread] unknown error.")
-		except:
+		except Exception:
 			print("[WitAiSttThread] unknown error.")
 
 		print("[WitAiSttThread] response text : ", text)
@@ -246,7 +244,7 @@ def auto_start_main(reason, **kwargs):
 			global witaistt_thread_instance
 			if witaistt_thread_instance:
 				witaistt_thread_instance.join()
-		except:
+		except Exception:
 			pass
 
 
@@ -258,7 +256,7 @@ def sessionstart(reason, session):
 		from Plugins.SystemPlugins.BluetoothSetup.bt import pybluetooth_instance
 		if pybluetooth_instance:
 			pybluetooth_instance.addVoiceHandler(voiceHandler)
-	except:
+	except Exception:
 		pass
 
 
